@@ -411,7 +411,7 @@ export const usersDev: Card[] = [
       github: "iimAtomic",
       linkedin: "vegbalux",
     },
-  }
+  },
   {
 
     name: "Juliana OTENIA",
