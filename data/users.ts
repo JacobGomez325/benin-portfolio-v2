@@ -290,6 +290,30 @@ export const usersDev: Card[] = [
     },
   },
   {
+    name: "Bobby Orphé HOUESSINON",
+    link: "https://bobby-orphe.com/",
+    linkSlug: "bobby-orphe.com",
+    tags: [
+		  Category.Backend,
+		  Category.DevOps,
+		  Category.Frontend
+    ],
+    technology: [
+      BackendTechnology.NodeJS_NestJS,
+      BackendTechnology.PHP_Laravel,
+      DevOpsTechnology.Docker,
+      FrontendTechnology.ReactJS,
+      FrontendTechnology.NextJS,
+    ],
+    description:
+      "FullStack developer working with #NestJS and #ReactJS also doing DevOps stuff",
+    socials: {
+      twitter: "bobbyorphe",
+      github: "Orphe-H",
+      linkedin: "bobby-orphé-houessinon-a8b967207",
+    },
+  },
+  {
     name: "JOSIAS DADY Lauryne",
     link: "https://www.linkedin.com/in/lauryne-josias-dady-3a4b051b4/",
     linkSlug: "josiaslauryne.dev",
@@ -411,7 +435,7 @@ export const usersDev: Card[] = [
       github: "iimAtomic",
       linkedin: "vegbalux",
     },
-  }
+  },
   {
 
     name: "Juliana OTENIA",
